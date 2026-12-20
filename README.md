@@ -5,7 +5,7 @@ trang cài đặt tiện ích **226789 – AI Screen Assistant** trên Chrome We
 
 - Đích đến: <https://chromewebstore.google.com/detail/mijpkahfmmldfoijfgclibogknhknknc>
 - Host: GitHub Pages (miễn phí, HTTPS tự động)
-- Tệp chính: `index.html` (chuyển hướng bằng JS + nút dự phòng), `404.html`, `CNAME`
+- Tệp chính: `index.html` (chuyển hướng ngay bằng meta refresh + JS, không có trang trung gian), `404.html`, `CNAME`
 
 ## Cấu hình DNS (bắt buộc — làm tại PA Vietnam)
 
